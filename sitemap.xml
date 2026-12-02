@@ -13,4 +13,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/about.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/about.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/contact.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/contact.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/disclaimer.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/nile-daily-ai/en/disclaimer.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/nile-daily-ai/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/nile-daily-ai/en/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/nile-daily-ai/disclaimer.html"/>
+  </url>
 </urlset>
